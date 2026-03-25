@@ -1,0 +1,247 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+}
+.container{
+    max-width: 1440px;
+    margin: 0 auto;
+}
+.header{
+    padding: 31px 168px;
+}
+.nav{
+    display: flex;
+    justify-content: space-between;
+}
+.nav ul{
+    display: flex;
+    gap: 25px;  
+    align-items: center;
+    font-weight: 700;
+    font-size: 13px;
+    color: #837D88;
+    letter-spacing: 1.5px;
+}
+.btn{
+    width: 146px;
+    height: 40px;
+    background-color: transparent;
+    color: #2C2830;
+}
+.btn1{
+    width: 146px;
+    height: 40px;
+    background-color: transparent;
+    color: white;
+    border: 1.5px solid #FFFFFF;
+}
+.highlighter{
+    
+    background-color: #2D2641;
+    padding: 105px 165px;
+    display: flex;
+    position: relative;
+    margin-bottom: 305px;
+}
+.left{
+    color: white;
+    width: 540px;
+}
+.left h1{
+    font-weight: 400;
+    font-size: 72px;
+    margin-top: 50px;
+    margin-bottom: 16px;
+}
+.left p{
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 26px;
+    margin-bottom: 24px;
+}
+#no{
+    position: absolute;
+    left: 0;
+    top: 414px;
+}
+#yes{
+    position: absolute;
+    right: 165px;
+}
+.section{
+    padding: 0 165px;
+    margin-bottom: 158px;
+}
+.section h2{
+    margin-top: 63px;
+    margin-bottom: 96px;
+    font-weight: 400;
+    font-size: 72px;
+    line-height: 64px;
+}
+.section ul{
+    display: flex;
+    justify-content: space-between;
+}
+.section li{
+    width: 350px;   
+}
+.section li h3{
+    margin-top: 32px;
+    margin-bottom: 16px;
+    font-weight: 400;
+    font-size: 28px;
+}
+.section li p{
+    color: #837D88;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 26px;
+}
+.section1{
+    padding: 0 165px;
+}
+.how{
+    max-width: 1110px;
+    background-color: #2D2641;
+    display: flex;
+    justify-content: space-between;
+    padding: 69px 81px;
+    position: relative;
+    align-items: center;
+    margin-bottom: 150px;
+}
+.section1 h2{
+    font-weight: 400;
+    font-size: 56px;
+    line-height: 56px;
+    color: white;
+}
+.btn2{
+    width: 160px;
+    height: 40px;
+    background-color: transparent;
+    color: white;
+    border: 1.5px solid #FFFFFF;
+}
+.section1 img{
+    position: absolute;
+    top: 0;
+    right: 0;
+}
+.footer{
+    background-color: #FAFAFA;
+    position: relative;
+    padding: 64px 165px;
+}
+#why{
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+.top{
+    display: flex;
+    justify-content: space-between;
+}
+hr{
+    margin-top: 36px;
+    margin-bottom: 48px;
+    background-color: #DADADA;
+}
+.af ul{
+    display: flex;
+    justify-content: space-between;
+}
+.af li{
+    font-weight: 700;
+    font-size: 13px;
+    letter-spacing: 1.5px;
+}
+.af li h2{
+    color: #837D88;
+}
+.af li h3{
+    margin-top: 36px;
+    margin-bottom: 16px;
+
+}
+@media (max-width:1405.98px){
+    #yes{
+        top: 0;
+        right: 30px;
+        height: 600px;
+    }
+    #no{
+        display: none;
+    }
+    .highlighter{
+        padding: 105px 30px;
+    }
+}
+@media (max-width:1365.98px){
+    .section li{
+        width: 250px;
+    }
+}
+@media (max-width:1090.98px){
+    .highlighter{
+        flex-direction: column-reverse;
+        align-items: center;
+        text-align: center;
+    }
+    .left img{
+        display: none;
+    }
+    #yes{
+        position: relative;
+        top: -104px;
+    }
+}
+@media (max-width:1024.98px){
+    .section h2{
+        text-align: center;
+    }
+    .section ul{
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 56px;
+    }
+    .section1{
+        padding: 0 24px;
+    }
+    #ih{
+        display: none;
+    }
+    .how{
+        flex-direction: column;
+        text-align: center;
+        gap: 40px;
+    }
+}
+@media (max-width:912.98px){
+    .header{
+        padding: 31px 24px;
+    }
+    .nav ul{
+        content: url(Group\ 2.svg);
+    }
+}
+@media (max-width:835.98px){
+    .top{
+        flex-direction: column;
+        text-align: center;
+        align-items: center;
+        gap: 32px;
+    }
+    .footer ul{
+        flex-direction: column;
+        text-align: center;
+        gap: 102px;
+    }
+    .section{
+        padding: 0 24px;
+    }
+}
